@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-maintained. Add each new post; see writing/README.md. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://georgedyke.com/</loc>
+  </url>
+  <url>
+    <loc>https://georgedyke.com/work/</loc>
+  </url>
+  <url>
+    <loc>https://georgedyke.com/writing/</loc>
+  </url>
+  <url>
+    <loc>https://georgedyke.com/writing/agentic-observing-systems/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://georgedyke.com/writing/data-centres-in-space/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://georgedyke.com/writing/eo-data-continuity-revisited/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://georgedyke.com/writing/ceos-database-day-job/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://georgedyke.com/writing/hello-world/</loc>
+    <lastmod>2026-11-05</lastmod>
+  </url>
+</urlset>

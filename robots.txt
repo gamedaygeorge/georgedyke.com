@@ -1,0 +1,5 @@
+# georgedyke.com — all crawlers welcome, including search and AI retrieval agents.
+User-agent: *
+Allow: /
+
+Sitemap: https://georgedyke.com/sitemap.xml

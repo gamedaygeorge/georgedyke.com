@@ -9,7 +9,8 @@ Hand-maintained static section. No build step.
 3. Write the body inside `<article>`. First paragraph gets `class="lede"`. Use `h2` for sections. Links to PDFs go in `/pubs/`; images go in `<slug>/` alongside the page.
 4. Add an entry to the top of the list in `index.html` (title, date, summary) with `data-tags="tag-a tag-b"` and matching `<a class="tag">` links. Put the same tags under the post byline and in the JSON-LD `keywords`.
 5. Add an `<item>` to the top of `feed.xml` and bump `lastBuildDate`. Dates are RFC 822, e.g. `Thu, 05 Nov 2026 00:00:00 +1100`.
-6. Check the page locally (`python3 -m http.server` from the repo root), then PR.
+6. Add a `<url>` for the post to `/sitemap.xml` (`lastmod` is the publish date; update it if the post is revised).
+7. Check the page locally (`python3 -m http.server` from the repo root), then PR.
 
 ## Tags
 
