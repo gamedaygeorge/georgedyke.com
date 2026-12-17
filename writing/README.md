@@ -23,6 +23,7 @@ is a linkable filtered view. Keep the set small and reuse before inventing. In u
 - `space-infrastructure` — orbital computing, communications and shared platforms
 - `data-continuity` — continuity and security of EO data supply (CEODA)
 - `ceos-database` — the CEOS MIM Database, EO Capabilities Explorer and API
+- `ai` — AI and agentic systems, including their implications for EO
 
 ## Conventions
 
